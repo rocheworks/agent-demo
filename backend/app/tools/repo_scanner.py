@@ -6,10 +6,9 @@ ALLOWED_EXTENSIONS = {
 }
 
 IGNORE_DIRS = {
-    ".git", "node_modules", "target", "build", "dist",
-    ".idea", ".vscode", "__pycache__"
+    ".git", ".venv", "venv", "env", "node_modules", "target", "build", "dist",
+    ".idea", ".vscode", ".pytest_cache", "site-packages",".mypy_cache", "__pycache__"
 }
-
 
 def scan_repository(repo_path: str, keyword: str | None = None) -> list[dict]:
     results = []

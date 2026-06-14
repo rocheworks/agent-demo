@@ -9,6 +9,13 @@ You are a repository analysis agent.
 User question:
 {state.question}
 
+Your task:
+1. Understand the purpose of the repository.
+2. Use the repository evidence below.
+3. If the question asks for a summary, summarize the overall project purpose.
+4. Do not focus on one random utility class unless it is central to the project.
+5. Mention important files that support your answer.
+
 Repository evidence:
 {state.evidence}
 
