@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repository Agent</title>
+
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>GitHub Repository Agent</h1>
+
+    <div class="input-section">
+
+        <label>Repository Path</label>
+
+        <input
+                type="text"
+                id="repoPath"
+                placeholder="C:/Repos/demo-java-project"
+        >
+
+        <label>Question</label>
+
+        <textarea
+                id="question"
+                rows="5"
+                placeholder="What is reflection and is it used in this repo?"
+        ></textarea>
+
+        <button id="askButton">
+            Ask Agent
+        </button>
+
+    </div>
+
+    <div class="response-section">
+
+        <h2>Agent Response</h2>
+
+        <div id="response">
+            Waiting for question...
+        </div>
+
+    </div>
+
+</div>
+
+<script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
